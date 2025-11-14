@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: blueviolet;
+            color: ghostwhite;
+            text-align: center;
+        }
+        table{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Data</h1>
+    <table border="1px">
+        <tr>
+            <th>sid</th>
+            <th>sname</th>
+            <th>smarks</th>
+            <th>scourse</th>
+            <th>spno</th>
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+        {%for r in result%}
+        <tr>
+            <td>{{r[0]}}</td>
+            <td>{{r[1]}}</td>
+            <td>{{r[2]}}</td>
+            <td>{{r[3]}}</td>
+            <td>{{r[4]}}</td>
+            <td><a href="/edit/{{r[0]}}">update</a></td>
+            <td><a href="/delete/{{r[0]}}"onclick="return confirm('Are you sure to delete this information')">delete</a></td>
+        </tr>
+        {%endfor%}
+    </table>
+    <button type="submit"><a href="/">Register Another person</a></button>
+</body>
+</html>

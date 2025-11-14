@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+  <style>
+    body{
+        background-color: dodgerblue;
+        color: pink;
+        text-align: center;
+    }
+  </style>
+    
+</head>
+
+<body>
+
+    <h1>Registration Form</h1>
+    <form action="{{url_for('Register')}}" method="post">
+        <label for="">Enter Student id:</label>
+        <input type="number" name="sid" id="" required><br><br>
+        <label for="">Enter Student Name:</label>
+        <input type="text" name="sname" id="" required><br><br>
+        <label for="">Enter Student Marks:</label>
+        <input type="number" name="smarks" id="" required><br><br>
+        <label for="">Enter Student Course:</label>
+        <input type="text" name="scourse" id="" required><br><br>
+        <label for="">Enter Student Mobile Number:</label>
+        <input type="number" name="spno" id="" required><br><br>
+        <button type="submit">Register</button> /* styles for register and edit pages */
+
+    </form>
+</body>
+
+</html>

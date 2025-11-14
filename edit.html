@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Student</title>
+
+    <style>
+        body{
+            background-color: springgreen;
+            color: mistyrose;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <form action="/update" method="POST" class="form-card">
+        <h2>Edit Student</h2>
+        <label for="">Student id:</label>
+        <input type="number" name="sid" value="{{result[0]}}" id=""><br><br>
+        <label for="">Student Name:</label>
+        <input type="text" name="sname" value="{{result[1]}}" id=""><br><br>
+        <label for="">Student Marks:</label>
+        <input type="number" name="smarks" value="{{result[2]}}" id=""><br><br>
+        <label for="">Student Course:</label>
+        <input type="text" name="scourse" value="{{result[3]}}" id=""><br><br>
+        <label for="">Student MobileNo:</label>
+        <input type="number" name="spno" value="{{result[4]}}" id=""><br><br>
+
+        <button type="submit">update</button>
+        <a href="/view" class="verify-link">verify</a>
+    </form>
+</body>
+</html>
